@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ratan Tata</title>
+
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- HEADER -->
+<div class="header">
+    <h1 class="main-title">RATAN TATA</h1>
+    <p class="subtitle">The Visionary Industrialist of India 🇮🇳</p>
+
+    <!-- NAVBAR -->
+    <div class="navbar">
+        <button class="active-btn" onclick="changeContent('home', this)">🏠 Home</button>
+        <button onclick="changeContent('early', this)">Early Life</button>
+        <button onclick="changeContent('edu', this)">Education</button>
+        <button onclick="changeContent('career', this)">Career</button>
+        <button onclick="changeContent('tata', this)">Tata Group</button>
+        <button onclick="changeContent('awards', this)">Awards</button>
+        <button onclick="changeContent('business', this)">Business</button>
+        <button onclick="changeContent('inspiration', this)">Inspiration</button>
+        <button onclick="changeContent('achievements', this)">Achievements</button>
+        <button onclick="changeContent('challenges', this)">Challenges</button>
+    </div>
+</div>
+
+<!-- CONTENT -->
+<div id="content" class="content-box"></div>
+
+<!-- WAVE -->
+<div class="wave">
+<svg viewBox="0 0 1440 320">
+<defs>
+<linearGradient id="waveGradient" x1="0%" y1="0%" x2="100%" y2="0%">
+<stop offset="0%" stop-color="#5f2c82"/>
+<stop offset="100%" stop-color="#49a09d"/>
+</linearGradient>
+</defs>
+<path fill="url(#waveGradient)"
+d="M0,224L80,202.7C160,181,320,139,480,122.7C640,107,800,117,960,144C1120,171,1280,213,1360,234.7L1440,256V320H0Z">
+</path>
+</svg>
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
